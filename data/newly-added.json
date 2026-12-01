@@ -1,15 +1,151 @@
 {
-  "fetchedAt": "2026-11-30T14:08:34.397Z",
+  "fetchedAt": "2026-12-01T21:44:03.779Z",
   "counts": {
-    "totalJobs": 38,
+    "totalJobs": 47,
     "totalEvents": 6,
     "totalScholarships": 7,
-    "newJobs": 0,
+    "newJobs": 9,
     "newEvents": 0,
     "newScholarships": 0,
-    "totalNew": 0
+    "totalNew": 9
   },
-  "jobs": [],
+  "jobs": [
+    {
+      "id": "adzuna-5984344971",
+      "title": "Product Security Leader",
+      "organization": "TE Connectivity",
+      "location": "Bangalore, Karnataka",
+      "type": "Full-time",
+      "postedDate": "2026-12-01T14:57:13.000Z",
+      "description": "This job is with TE Connectivity, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At TE, you will unleash your potential working with people from diverse backgrounds and industries to create a safer, sustainable and more connected world. Job Overview TE Connectivity Ltd. is a $16 billion glo",
+      "url": "https://www.adzuna.in/land/ad/5984344971?se=RKYWUtDt8RGcKPwAAL_ZKg&utm_medium=api&utm_source=6848710c&v=D28A6D6E47110BB66DD9143B9331AFEDF560FA69",
+      "source": "adzuna",
+      "tags": [
+        "Cybersecurity",
+        "cybersecurity"
+      ]
+    },
+    {
+      "id": "adzuna-5984344819",
+      "title": "OT SECURITY ANALYST (EL)",
+      "organization": "ABB",
+      "location": "Bangalore, Karnataka",
+      "type": "Full-time",
+      "postedDate": "2026-12-01T14:57:10.000Z",
+      "description": "This job is with ABB, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At ABB, we help industries run leaner and cleaner-and every person here makes that happen. You'll be empowered to lead, supported to grow, and proud of the impact we create together. Join us and help run what runs the worl",
+      "url": "https://www.adzuna.in/land/ad/5984344819?se=RKYWUtDt8RGcKPwAAL_ZKg&utm_medium=api&utm_source=6848710c&v=415AF9F185D4CEDE1B04302CBCC409784DBB1092",
+      "source": "adzuna",
+      "tags": [
+        "Cybersecurity",
+        "cybersecurity"
+      ]
+    },
+    {
+      "id": "adzuna-5984345070",
+      "title": "LEAD PROJECT MANAGER",
+      "organization": "TE Connectivity",
+      "location": "Bangalore, Karnataka",
+      "type": "Full-time",
+      "postedDate": "2026-12-01T14:57:15.000Z",
+      "description": "This job is with TE Connectivity, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At TE, you will unleash your potential working with people from diverse backgrounds and industries to create a safer, sustainable and more connected world. Job Overview The Senior Technical Program Manager lead",
+      "url": "https://www.adzuna.in/land/ad/5984345070?se=RKYWUtDt8RGcKPwAAL_ZKg&utm_medium=api&utm_source=6848710c&v=B511C50ABB2E764D7BAE2B071A78FB9C7AFA7ADD",
+      "source": "adzuna",
+      "tags": [
+        "Cybersecurity",
+        "cybersecurity"
+      ]
+    },
+    {
+      "id": "adzuna-5984344801",
+      "title": "IT&D Senior Analyst, Core Infrastructure",
+      "organization": "Reckitt",
+      "location": "Hyderabad, Telangana",
+      "type": "Full-time",
+      "postedDate": "2026-12-01T14:57:10.000Z",
+      "description": "This job is with Reckitt, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. We are Reckitt Home to the world's best loved and trusted hygiene, health, and nutrition brands. Our purpose defines why we exist: to protect, heal and nurture in the relentless pursuit of a cleaner, healthier world. W",
+      "url": "https://www.adzuna.in/land/ad/5984344801?se=RKYWUtDt8RGcKPwAAL_ZKg&utm_medium=api&utm_source=6848710c&v=7F5398CD9EF64DAFA2FAC3D565847E2862D28348",
+      "source": "adzuna",
+      "tags": [
+        "Cybersecurity",
+        "cybersecurity"
+      ]
+    },
+    {
+      "id": "adzuna-5984345033",
+      "title": "Project Lead Engineer – 800xA",
+      "organization": "ABB",
+      "location": "Bangalore, Karnataka",
+      "type": "Full-time",
+      "postedDate": "2026-12-01T14:57:14.000Z",
+      "description": "This job is with ABB, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At ABB, we help industries run leaner and cleaner-and every person here makes that happen. You'll be empowered to lead, supported to grow, and proud of the impact we create together. Join us and help run what runs the worl",
+      "url": "https://www.adzuna.in/land/ad/5984345033?se=RKYWUtDt8RGcKPwAAL_ZKg&utm_medium=api&utm_source=6848710c&v=50DEC53BACC788BA8126AFE28997FC56377AF412",
+      "source": "adzuna",
+      "tags": [
+        "Cybersecurity",
+        "cybersecurity"
+      ]
+    },
+    {
+      "id": "adzuna-5984344950",
+      "title": "Talent Pool : Sales Support Specialist/ Sales Support Manager/ Service Sales Support",
+      "organization": "ABB",
+      "location": "Bangalore, Karnataka",
+      "type": "Full-time",
+      "postedDate": "2026-12-01T14:57:13.000Z",
+      "description": "This job is with ABB, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At ABB, we help industries outrun - leaner and cleaner. Here, progress is an expectation - for you, your team, and the world. As a global market leader, we'll give you what you need to make it happen. It won't always be ea",
+      "url": "https://www.adzuna.in/land/ad/5984344950?se=RKYWUtDt8RGcKPwAAL_ZKg&utm_medium=api&utm_source=6848710c&v=518776723A7B5E81849FECC67D666EEF8BCA17FE",
+      "source": "adzuna",
+      "tags": [
+        "Cybersecurity",
+        "cybersecurity"
+      ]
+    },
+    {
+      "id": "adzuna-5984345034",
+      "title": "Network Security Engineer",
+      "organization": "S&P Global",
+      "location": "Hyderabad, Telangana",
+      "type": "Full-time",
+      "postedDate": "2026-12-01T14:57:14.000Z",
+      "description": "This job is with S&P Global, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. About the Role: Grade Level (for internal use): 11 Role Summary We are seeking a Network Security Engineer to design, implement, maintain, and improve security controls across enterprise network environments. The en",
+      "url": "https://www.adzuna.in/land/ad/5984345034?se=RKYWUtDt8RGcKPwAAL_ZKg&utm_medium=api&utm_source=6848710c&v=00268921E3A4F66EDC0EDA7A1837E10E0CDD0702",
+      "source": "adzuna",
+      "tags": [
+        "Cybersecurity",
+        "cybersecurity"
+      ]
+    },
+    {
+      "id": "adzuna-5984345434",
+      "title": "Control Resilience Assessor",
+      "organization": "WTW",
+      "location": "Mumbai, Maharashtra",
+      "type": "Full-time",
+      "postedDate": "2026-12-01T14:57:21.000Z",
+      "description": "This job is with WTW, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Description About The Company: WTW (NASDAQ: WTW) is in the business of people, risk and capital. With roots dating to 1828, our company has over 45,000 colleagues serving more than 140 countries and markets. Our values – c",
+      "url": "https://www.adzuna.in/land/ad/5984345434?se=RKYWUtDt8RGcKPwAAL_ZKg&utm_medium=api&utm_source=6848710c&v=802783B29A04D9C162FE3B8C92B7B9457361BA51",
+      "source": "adzuna",
+      "tags": [
+        "Cybersecurity",
+        "cybersecurity"
+      ]
+    },
+    {
+      "id": "adzuna-5984346156",
+      "title": "Information Security Analyst",
+      "organization": "Deutsche Bank",
+      "location": "Pune, Maharashtra",
+      "type": "Full-time",
+      "postedDate": "2026-12-01T14:57:30.000Z",
+      "description": "This job is with Deutsche Bank, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Position Overview As an IAM Engineer you will act as the technical expert for identity lifecycle management. Your primary task is to securely onboard enterprise applications into central request/approval, recerti",
+      "url": "https://www.adzuna.in/land/ad/5984346156?se=aukkU9Dt8RGtEdVuvcHfTA&utm_medium=api&utm_source=6848710c&v=541FA70E20137E71803B55A8C4C691E39E0D0450",
+      "source": "adzuna",
+      "tags": [
+        "Cybersecurity",
+        "information security"
+      ]
+    }
+  ],
   "events": [],
   "scholarships": []
 }
