@@ -1,54 +1,99 @@
 {
-  "fetchedAt": "2026-12-04T04:39:43.581Z",
+  "fetchedAt": "2026-12-05T12:22:57.916Z",
   "counts": {
-    "totalJobs": 57,
+    "totalJobs": 61,
     "totalEvents": 6,
     "totalScholarships": 7,
-    "newJobs": 5,
+    "newJobs": 7,
     "newEvents": 0,
     "newScholarships": 0,
-    "totalNew": 5
+    "totalNew": 7
   },
   "jobs": [
     {
-      "id": "adzuna-5985737388",
-      "title": "R&D Senior Software Engineer",
-      "organization": "ABB",
-      "location": "Bangalore, Karnataka",
-      "type": "Full-time",
-      "postedDate": "2026-12-02T10:57:54.000Z",
-      "description": "This job is with ABB, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At ABB, we help industries run leaner and cleaner-and every person here makes that happen. You'll be empowered to lead, supported to grow, and proud of the impact we create together. Join us and help run what runs the worl",
-      "url": "https://www.adzuna.in/land/ad/5985737388?se=ap1quJzv8RG1Id7tNleVaA&utm_medium=api&utm_source=6848710c&v=1ED1E55BA3934E768A8F74BAAE82E447087A8056",
-      "source": "adzuna",
-      "tags": [
-        "Cybersecurity",
-        "cybersecurity"
-      ]
-    },
-    {
-      "id": "adzuna-5986637555",
-      "title": "Cybersecurity Manager",
-      "organization": "Training Basket",
-      "location": "Ator Nagla, Ghaziabad",
-      "type": "Full-time",
-      "postedDate": "2026-12-03T00:50:30.000Z",
-      "description": "Develop, implement, and manage organizational cybersecurity strategies and policies. Monitor security systems and identify potential vulnerabilities and threats. Lead security audits, risk assessments, and vulnerability management activities. Manage incident response, investigation, and recovery processes. Ensure network, application, endpoint, and cloud security. Oversee security tools such as fi",
-      "url": "https://www.adzuna.in/details/5986637555?utm_medium=api&utm_source=6848710c",
-      "source": "adzuna",
-      "tags": [
-        "Cybersecurity",
-        "cybersecurity"
-      ]
-    },
-    {
-      "id": "adzuna-5987935850",
-      "title": "SOC Analyst",
-      "organization": "Coins.ph",
+      "id": "adzuna-5987666501",
+      "title": "Intermediate IT Auditor",
+      "organization": "Moody's",
       "location": "India",
       "type": "Full-time",
-      "postedDate": "2026-12-03T18:39:54.000Z",
-      "description": "Join the Pioneer Crypto Brand in the Philippines! Coins is the most established crypto brand in The Philippines and has gained the trust of more than 18 million users. Through the easy-to-use mobile app, users can buy and sell a variety of different cryptocurrencies and access a wide range of financial services. Coins is fully regulated by the Bangko Sentral ng Pilipinas (BSP) and is the first eve",
-      "url": "https://www.adzuna.in/details/5987935850?utm_medium=api&utm_source=6848710c",
+      "postedDate": "2026-12-03T16:58:38.000Z",
+      "description": "This job is with Moody's, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At Moody's, we unite the brightest minds to turn today’s risks into tomorrow’s opportunities. We do this by striving to create an inclusive environment where everyone feels welcome to be who they are—with the freedom t",
+      "url": "https://www.adzuna.in/land/ad/5987666501?se=whV3mabw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=6848710c&v=D746DD8A51194D82B981692B45B16466A1325344",
+      "source": "adzuna",
+      "tags": [
+        "Cybersecurity",
+        "cybersecurity"
+      ]
+    },
+    {
+      "id": "adzuna-5990357803",
+      "title": "Associate Test Engineer",
+      "organization": "ABB",
+      "location": "Bangalore Rural, Karnataka",
+      "type": "Full-time",
+      "postedDate": "2026-12-05T09:00:16.000Z",
+      "description": "This job is with ABB, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At ABB, we help industries run leaner and cleaner-and every person here makes that happen. You'll be empowered to lead, supported to grow, and proud of the impact we create together. Join us and help run what runs the worl",
+      "url": "https://www.adzuna.in/land/ad/5990357803?se=whV3mabw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=6848710c&v=1EEE665E78F4EC53BB78A92B0D05A4131AD5388B",
+      "source": "adzuna",
+      "tags": [
+        "Cybersecurity",
+        "cybersecurity"
+      ]
+    },
+    {
+      "id": "adzuna-5984345381",
+      "title": "IT&D Senior Manager SAP Integration",
+      "organization": "Reckitt",
+      "location": "Hyderabad, Telangana",
+      "type": "Full-time",
+      "postedDate": "2026-12-01T14:57:21.000Z",
+      "description": "This job is with Reckitt, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. We are Reckitt Home to the world's best loved and trusted hygiene, health, and nutrition brands. Our purpose defines why we exist: to protect, heal and nurture in the relentless pursuit of a cleaner, healthier world. W",
+      "url": "https://www.adzuna.in/land/ad/5984345381?se=whV3mabw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=6848710c&v=C9320C9F26EA91489FBDFFC013B57B24F04BCFD1",
+      "source": "adzuna",
+      "tags": [
+        "Cybersecurity",
+        "cybersecurity"
+      ]
+    },
+    {
+      "id": "adzuna-5987032208",
+      "title": "Electrical Design Engineer",
+      "organization": "ABB",
+      "location": "Nashik, Maharashtra",
+      "type": "Full-time",
+      "postedDate": "2026-12-03T07:05:11.000Z",
+      "description": "This job is with ABB, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At ABB, we help industries run leaner and cleaner-and every person here makes that happen. You'll be empowered to lead, supported to grow, and proud of the impact we create together. Join us and help run what runs the worl",
+      "url": "https://www.adzuna.in/land/ad/5987032208?se=whV3mabw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=6848710c&v=D1D298A1D38A5B929373CF76D96FCC599C0BC377",
+      "source": "adzuna",
+      "tags": [
+        "Cybersecurity",
+        "cybersecurity"
+      ]
+    },
+    {
+      "id": "adzuna-5987032590",
+      "title": "Electrical Design Engineer",
+      "organization": "ABB",
+      "location": "Nashik, Maharashtra",
+      "type": "Full-time",
+      "postedDate": "2026-12-03T07:05:19.000Z",
+      "description": "This job is with ABB, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At ABB, we help industries run leaner and cleaner-and every person here makes that happen. You'll be empowered to lead, supported to grow, and proud of the impact we create together. Join us and help run what runs the worl",
+      "url": "https://www.adzuna.in/land/ad/5987032590?se=whV3mabw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=6848710c&v=00046147C36DE214C1824B439E8E8623B3BBFCF5",
+      "source": "adzuna",
+      "tags": [
+        "Cybersecurity",
+        "cybersecurity"
+      ]
+    },
+    {
+      "id": "adzuna-5989794295",
+      "title": "SOC Analyst",
+      "organization": "Dalberg",
+      "location": "India",
+      "type": "Full-time",
+      "postedDate": "2026-12-04T22:15:23.000Z",
+      "description": "Description Maximize your potential. Tackle the world’s toughest problems. Build expertise in areas that matter to you. Become a global development leader. ABOUT DALBERG We are a global group working to build a more sustainable planet and inclusive societies where all people can thrive. As a diverse, purpose-driven community of professionals, it works in collaboration with local communities and gl",
+      "url": "https://www.adzuna.in/details/5989794295?utm_medium=api&utm_source=6848710c",
       "source": "adzuna",
       "tags": [
         "Cybersecurity",
@@ -56,29 +101,14 @@
       ]
     },
     {
-      "id": "adzuna-5988264764",
-      "title": "Penetration Testing - Director - Cybersecurity Engineerin",
-      "organization": "Morgan Stanley",
-      "location": "India",
-      "type": "Full-time",
-      "postedDate": "2026-12-03T22:09:55.000Z",
-      "description": "We're seeking someone to join our team as a Penetration Testing and Assessment Team. Team is looking for an experienced cybersecurity professional with extensive experience of vulnerability management procedures, penetration testing/ethical hacking and risk mitigation. This position is ideal for a seasoned cyber professional who would like to broaden their skills and bridge the gap between deep te",
-      "url": "https://www.adzuna.in/details/5988264764?utm_medium=api&utm_source=6848710c",
-      "source": "adzuna",
-      "tags": [
-        "Cybersecurity",
-        "ethical hacking"
-      ]
-    },
-    {
-      "id": "adzuna-5987033531",
-      "title": "Information Security Analyst, AS",
-      "organization": "Deutsche Bank",
+      "id": "adzuna-5990357782",
+      "title": "SR INFORMATION SECURITY ANALYST",
+      "organization": "TE Connectivity",
       "location": "Bangalore, Karnataka",
       "type": "Full-time",
-      "postedDate": "2026-12-03T07:05:35.000Z",
-      "description": "This job is with Deutsche Bank, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Position Overview Role Description The Chief Security Office (CSO) is responsible for the creation, maintenance, and implementation of the information security strategy of Deutsche Bank Group. CSO steers the meas",
-      "url": "https://www.adzuna.in/details/5987033531?utm_medium=api&utm_source=6848710c",
+      "postedDate": "2026-12-05T09:00:15.000Z",
+      "description": "This job is with TE Connectivity, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At TE, you will unleash your potential working with people from diverse backgrounds and industries to create a safer, sustainable and more connected world. Job Overview The Cyber Security Metrics and Analytics ",
+      "url": "https://www.adzuna.in/land/ad/5990357782?se=6Jyvmqbw8RGIcuhQ5mYYug&utm_medium=api&utm_source=6848710c&v=C4AA2462677E74D33EA18D3379695DAC7396CD79",
       "source": "adzuna",
       "tags": [
         "Cybersecurity",
