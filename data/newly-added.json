@@ -1,118 +1,28 @@
 {
-  "fetchedAt": "2026-12-05T12:22:57.916Z",
+  "fetchedAt": "2026-12-06T12:19:13.100Z",
   "counts": {
-    "totalJobs": 61,
+    "totalJobs": 58,
     "totalEvents": 6,
     "totalScholarships": 7,
-    "newJobs": 7,
+    "newJobs": 1,
     "newEvents": 0,
     "newScholarships": 0,
-    "totalNew": 7
+    "totalNew": 1
   },
   "jobs": [
     {
-      "id": "adzuna-5987666501",
-      "title": "Intermediate IT Auditor",
-      "organization": "Moody's",
-      "location": "India",
+      "id": "adzuna-5991193556",
+      "title": "Senior Manager, macOS Endpoint Engineering & Support",
+      "organization": "Pfizer",
+      "location": "Chennai, Tamil Nadu",
       "type": "Full-time",
-      "postedDate": "2026-12-03T16:58:38.000Z",
-      "description": "This job is with Moody's, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At Moody's, we unite the brightest minds to turn today’s risks into tomorrow’s opportunities. We do this by striving to create an inclusive environment where everyone feels welcome to be who they are—with the freedom t",
-      "url": "https://www.adzuna.in/land/ad/5987666501?se=whV3mabw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=6848710c&v=D746DD8A51194D82B981692B45B16466A1325344",
+      "postedDate": "2026-12-05T19:13:05.000Z",
+      "description": "This job is with Pfizer, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. ROLE SUMMARY The Senior Manager, macOS End Point Engineering & Support is a hands-on engineering role responsible for L3 operational support of Apple macOS endpoints across the enterprise. This role maintains a reliable",
+      "url": "https://www.adzuna.in/land/ad/5991193556?se=PLPxPW_x8RGIcuhQ5mYYug&utm_medium=api&utm_source=6848710c&v=527BD7D8AA8414CDBD5AD368362F115A63240D4B",
       "source": "adzuna",
       "tags": [
         "Cybersecurity",
         "cybersecurity"
-      ]
-    },
-    {
-      "id": "adzuna-5990357803",
-      "title": "Associate Test Engineer",
-      "organization": "ABB",
-      "location": "Bangalore Rural, Karnataka",
-      "type": "Full-time",
-      "postedDate": "2026-12-05T09:00:16.000Z",
-      "description": "This job is with ABB, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At ABB, we help industries run leaner and cleaner-and every person here makes that happen. You'll be empowered to lead, supported to grow, and proud of the impact we create together. Join us and help run what runs the worl",
-      "url": "https://www.adzuna.in/land/ad/5990357803?se=whV3mabw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=6848710c&v=1EEE665E78F4EC53BB78A92B0D05A4131AD5388B",
-      "source": "adzuna",
-      "tags": [
-        "Cybersecurity",
-        "cybersecurity"
-      ]
-    },
-    {
-      "id": "adzuna-5984345381",
-      "title": "IT&D Senior Manager SAP Integration",
-      "organization": "Reckitt",
-      "location": "Hyderabad, Telangana",
-      "type": "Full-time",
-      "postedDate": "2026-12-01T14:57:21.000Z",
-      "description": "This job is with Reckitt, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. We are Reckitt Home to the world's best loved and trusted hygiene, health, and nutrition brands. Our purpose defines why we exist: to protect, heal and nurture in the relentless pursuit of a cleaner, healthier world. W",
-      "url": "https://www.adzuna.in/land/ad/5984345381?se=whV3mabw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=6848710c&v=C9320C9F26EA91489FBDFFC013B57B24F04BCFD1",
-      "source": "adzuna",
-      "tags": [
-        "Cybersecurity",
-        "cybersecurity"
-      ]
-    },
-    {
-      "id": "adzuna-5987032208",
-      "title": "Electrical Design Engineer",
-      "organization": "ABB",
-      "location": "Nashik, Maharashtra",
-      "type": "Full-time",
-      "postedDate": "2026-12-03T07:05:11.000Z",
-      "description": "This job is with ABB, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At ABB, we help industries run leaner and cleaner-and every person here makes that happen. You'll be empowered to lead, supported to grow, and proud of the impact we create together. Join us and help run what runs the worl",
-      "url": "https://www.adzuna.in/land/ad/5987032208?se=whV3mabw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=6848710c&v=D1D298A1D38A5B929373CF76D96FCC599C0BC377",
-      "source": "adzuna",
-      "tags": [
-        "Cybersecurity",
-        "cybersecurity"
-      ]
-    },
-    {
-      "id": "adzuna-5987032590",
-      "title": "Electrical Design Engineer",
-      "organization": "ABB",
-      "location": "Nashik, Maharashtra",
-      "type": "Full-time",
-      "postedDate": "2026-12-03T07:05:19.000Z",
-      "description": "This job is with ABB, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At ABB, we help industries run leaner and cleaner-and every person here makes that happen. You'll be empowered to lead, supported to grow, and proud of the impact we create together. Join us and help run what runs the worl",
-      "url": "https://www.adzuna.in/land/ad/5987032590?se=whV3mabw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=6848710c&v=00046147C36DE214C1824B439E8E8623B3BBFCF5",
-      "source": "adzuna",
-      "tags": [
-        "Cybersecurity",
-        "cybersecurity"
-      ]
-    },
-    {
-      "id": "adzuna-5989794295",
-      "title": "SOC Analyst",
-      "organization": "Dalberg",
-      "location": "India",
-      "type": "Full-time",
-      "postedDate": "2026-12-04T22:15:23.000Z",
-      "description": "Description Maximize your potential. Tackle the world’s toughest problems. Build expertise in areas that matter to you. Become a global development leader. ABOUT DALBERG We are a global group working to build a more sustainable planet and inclusive societies where all people can thrive. As a diverse, purpose-driven community of professionals, it works in collaboration with local communities and gl",
-      "url": "https://www.adzuna.in/details/5989794295?utm_medium=api&utm_source=6848710c",
-      "source": "adzuna",
-      "tags": [
-        "Cybersecurity",
-        "SOC analyst"
-      ]
-    },
-    {
-      "id": "adzuna-5990357782",
-      "title": "SR INFORMATION SECURITY ANALYST",
-      "organization": "TE Connectivity",
-      "location": "Bangalore, Karnataka",
-      "type": "Full-time",
-      "postedDate": "2026-12-05T09:00:15.000Z",
-      "description": "This job is with TE Connectivity, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At TE, you will unleash your potential working with people from diverse backgrounds and industries to create a safer, sustainable and more connected world. Job Overview The Cyber Security Metrics and Analytics ",
-      "url": "https://www.adzuna.in/land/ad/5990357782?se=6Jyvmqbw8RGIcuhQ5mYYug&utm_medium=api&utm_source=6848710c&v=C4AA2462677E74D33EA18D3379695DAC7396CD79",
-      "source": "adzuna",
-      "tags": [
-        "Cybersecurity",
-        "information security"
       ]
     }
   ],
