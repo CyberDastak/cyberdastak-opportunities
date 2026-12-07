@@ -1,31 +1,15 @@
 {
-  "fetchedAt": "2026-12-06T12:19:13.100Z",
+  "fetchedAt": "2026-12-07T13:57:32.416Z",
   "counts": {
-    "totalJobs": 58,
-    "totalEvents": 6,
+    "totalJobs": 56,
+    "totalEvents": 5,
     "totalScholarships": 7,
-    "newJobs": 1,
+    "newJobs": 0,
     "newEvents": 0,
     "newScholarships": 0,
-    "totalNew": 1
+    "totalNew": 0
   },
-  "jobs": [
-    {
-      "id": "adzuna-5991193556",
-      "title": "Senior Manager, macOS Endpoint Engineering & Support",
-      "organization": "Pfizer",
-      "location": "Chennai, Tamil Nadu",
-      "type": "Full-time",
-      "postedDate": "2026-12-05T19:13:05.000Z",
-      "description": "This job is with Pfizer, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. ROLE SUMMARY The Senior Manager, macOS End Point Engineering & Support is a hands-on engineering role responsible for L3 operational support of Apple macOS endpoints across the enterprise. This role maintains a reliable",
-      "url": "https://www.adzuna.in/land/ad/5991193556?se=PLPxPW_x8RGIcuhQ5mYYug&utm_medium=api&utm_source=6848710c&v=527BD7D8AA8414CDBD5AD368362F115A63240D4B",
-      "source": "adzuna",
-      "tags": [
-        "Cybersecurity",
-        "cybersecurity"
-      ]
-    }
-  ],
+  "jobs": [],
   "events": [],
   "scholarships": []
 }

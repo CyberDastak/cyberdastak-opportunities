@@ -76,21 +76,5 @@
       "Bengaluru",
       "OSINT"
     ]
-  },
-  {
-    "id": "event-curated-aHR0cHM6Ly9p",
-    "title": "c0c0n International Hacking and Cybersecurity Briefing",
-    "organization": "Kerala Police & ISRA",
-    "location": "Kochi, Kerala, India / Hybrid",
-    "date": "2026-10-08",
-    "description": "One of the oldest and largest cybersecurity and hacking conferences in India, organized by Kerala Police, ISRA, and leading infosec communities.",
-    "url": "https://isra.org.in/c0c0n/",
-    "source": "curated",
-    "tags": [
-      "Conference",
-      "India",
-      "Hacking",
-      "Infosec"
-    ]
   }
 ]
