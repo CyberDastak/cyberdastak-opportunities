@@ -1,28 +1,103 @@
 {
-  "fetchedAt": "2026-12-10T18:41:47.153Z",
+  "fetchedAt": "2026-12-11T19:56:02.975Z",
   "counts": {
-    "totalJobs": 59,
+    "totalJobs": 58,
     "totalEvents": 5,
     "totalScholarships": 7,
-    "newJobs": 1,
+    "newJobs": 6,
     "newEvents": 0,
     "newScholarships": 0,
-    "totalNew": 1
+    "totalNew": 6
   },
   "jobs": [
     {
-      "id": "adzuna-5997716565",
-      "title": "Cyber Security Analyst – Penetration Testing",
-      "organization": "Ford Motor Company",
-      "location": "Chennai, Tamil Nadu",
+      "id": "adzuna-5998657682",
+      "title": "Cybersecurity Sales Lead",
+      "organization": "ABB",
+      "location": "Bangalore, Karnataka",
       "type": "Full-time",
-      "postedDate": "2026-12-10T17:38:01.000Z",
-      "description": "Cyber Security Analyst – Penetration Testing is responsible for performing security assessments for applications, infrastructure and emerging technologies, guiding product / service teams in secure design and implementation of IT systems. Position Responsibilities Include Perform Penetration tests for high-risk Enterprise IT assets. Gain understanding of the business process, application architect",
-      "url": "https://www.adzuna.in/details/5997716565?utm_medium=api&utm_source=6848710c",
+      "postedDate": "2026-12-11T05:03:45.000Z",
+      "description": "This job is with ABB, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At ABB, we help industries run leaner and cleaner-and every person here makes that happen. You'll be empowered to lead, supported to grow, and proud of the impact we create together. Join us and help run what runs the worl",
+      "url": "https://www.adzuna.in/land/ad/5998657682?se=xP-g4pz18RGj6o5JssM-ew&utm_medium=api&utm_source=6848710c&v=0E6BC6E9BC804FE63A04B11B0BE5154EA2A820AC",
       "source": "adzuna",
       "tags": [
         "Cybersecurity",
-        "penetration testing"
+        "cybersecurity"
+      ]
+    },
+    {
+      "id": "adzuna-5999905945",
+      "title": "Cybersecurity",
+      "organization": "Black Box",
+      "location": "Bangalore, Karnataka",
+      "type": "Full-time",
+      "postedDate": "2026-12-11T22:15:28.000Z",
+      "description": "Description JD Overview: This position – Security Analyst Summary - Individual will primarily be responsible to research, evaluate, design, configure, implement, maintain and monitor the Crowdstrike falcon complete platform and other security systems and product solutions and triage security incidents related to such platforms. The role will also be responsible for general security administration ",
+      "url": "https://www.adzuna.in/details/5999905945?utm_medium=api&utm_source=6848710c",
+      "source": "adzuna",
+      "tags": [
+        "Cybersecurity",
+        "cybersecurity"
+      ]
+    },
+    {
+      "id": "adzuna-5998657685",
+      "title": "Mechanical designer Engineer",
+      "organization": "ABB",
+      "location": "Vadodara, Gujarat",
+      "type": "Full-time",
+      "postedDate": "2026-12-11T05:03:45.000Z",
+      "description": "This job is with ABB, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At ABB, we help industries run leaner and cleaner-and every person here makes that happen. You'll be empowered to lead, supported to grow, and proud of the impact we create together. Join us and help run what runs the worl",
+      "url": "https://www.adzuna.in/land/ad/5998657685?se=xP-g4pz18RGj6o5JssM-ew&utm_medium=api&utm_source=6848710c&v=1D99AFDA01F7A71987577605362FF9347C7B6CCF",
+      "source": "adzuna",
+      "tags": [
+        "Cybersecurity",
+        "cybersecurity"
+      ]
+    },
+    {
+      "id": "adzuna-6000056755",
+      "title": "Mechanical Design Engineer",
+      "organization": "ABB",
+      "location": "Vadodara, Gujarat",
+      "type": "Full-time",
+      "postedDate": "2026-12-12T01:04:15.000Z",
+      "description": "This job is with ABB, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At ABB, we help industries run leaner and cleaner-and every person here makes that happen. You'll be empowered to lead, supported to grow, and proud of the impact we create together. Join us and help run what runs the worl",
+      "url": "https://www.adzuna.in/land/ad/6000056755?se=xP-g4pz18RGj6o5JssM-ew&utm_medium=api&utm_source=6848710c&v=AF206C20DB37E587F1D761CB623EBA91EDD8C424",
+      "source": "adzuna",
+      "tags": [
+        "Cybersecurity",
+        "cybersecurity"
+      ]
+    },
+    {
+      "id": "adzuna-5998813328",
+      "title": "Cybersecurity Engineer",
+      "organization": "BETSOL",
+      "location": "Bangalore, Karnataka",
+      "type": "Full-time",
+      "postedDate": "2026-12-11T07:20:00.000Z",
+      "description": "Job Description About the Role: The Cybersecurity Engineer is responsible for designing, implementing, and maintaining the technical security controls and infrastructure required to protect organizational assets. The role is heavily focused on threat detection and response, vulnerability management, endpoint protection, and incident response readiness in both BYOD and corporate environments. Respo",
+      "url": "https://www.adzuna.in/details/5998813328?utm_medium=api&utm_source=6848710c",
+      "source": "adzuna",
+      "tags": [
+        "Cybersecurity",
+        "cybersecurity"
+      ]
+    },
+    {
+      "id": "adzuna-6000056577",
+      "title": "Design Engineer- Electrical",
+      "organization": "ABB",
+      "location": "Nashik, Maharashtra",
+      "type": "Full-time",
+      "postedDate": "2026-12-12T01:04:12.000Z",
+      "description": "This job is with ABB, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. At ABB, we help industries run leaner and cleaner-and every person here makes that happen. You'll be empowered to lead, supported to grow, and proud of the impact we create together. Join us and help run what runs the worl",
+      "url": "https://www.adzuna.in/land/ad/6000056577?se=xP-g4pz18RGj6o5JssM-ew&utm_medium=api&utm_source=6848710c&v=4729E1F19E3D4840EB7C014B5389F3DA81B14661",
+      "source": "adzuna",
+      "tags": [
+        "Cybersecurity",
+        "cybersecurity"
       ]
     }
   ],
