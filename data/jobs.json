@@ -1,5 +1,20 @@
 [
   {
+    "id": "adzuna-6003162462",
+    "title": "Senior, Cybersecurity Penetration Tester",
+    "organization": "Schneider Electric",
+    "location": "Bangalore, Karnataka",
+    "type": "Full-time",
+    "postedDate": "2026-12-14T09:45:33.000Z",
+    "description": "Cybersecurity Penetration Tester Schneider Digital is the global IT organization within Schneider Electric. We have, within our Cybersecurity function, an objective to assess the security of our systems, to identify security risks before those materialize. Technical assurance, by means of security testing of the actual system, is crucial so we identify application related issues that need to be ad",
+    "url": "https://www.adzuna.in/details/6003162462?utm_medium=api&utm_source=6848710c",
+    "source": "adzuna",
+    "tags": [
+      "Cybersecurity",
+      "penetration testing"
+    ]
+  },
+  {
     "id": "adzuna-6002712491",
     "title": "Sr Penetration Tester",
     "organization": "Rakuten",
@@ -927,21 +942,6 @@
     "tags": [
       "Cybersecurity",
       "cybersecurity"
-    ]
-  },
-  {
-    "id": "adzuna-5982444804",
-    "title": "Security Architect - DevSecOps  Application Security",
-    "organization": "Colt Technology Services",
-    "location": "Bangalore, Karnataka",
-    "type": "Full-time",
-    "postedDate": "2026-11-29T12:54:46.000Z",
-    "description": "This job is with Colt Technology Services, an inclusive employer and a member of myGwork – the largest global platform for the LGBTQ business community. Please do not contact the recruiter directly. Colt provides network, voice and data centre services to thousands of businesses around the world, allowing them to focus on delivering their business goals instead of the underlying infrastructure. Wh",
-    "url": "https://www.adzuna.in/land/ad/5982444804?se=UvyJEu_r8RG6c4ORNVAAGA&utm_medium=api&utm_source=6848710c&v=4F4E252CBF864A926AF50930A0E7ED9D425DF7B4",
-    "source": "adzuna",
-    "tags": [
-      "Cybersecurity",
-      "penetration testing"
     ]
   }
 ]
