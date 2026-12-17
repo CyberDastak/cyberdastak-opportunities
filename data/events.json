@@ -60,21 +60,5 @@
       "Community",
       "CTF"
     ]
-  },
-  {
-    "id": "event-curated-aHR0cHM6Ly93",
-    "title": "Innefu Cyber Intelligence & AI Summit",
-    "organization": "Innefu Labs",
-    "location": "Bengaluru, Karnataka, India",
-    "date": "2026-10-18",
-    "description": "Specialized summit on predictive intelligence, open-source intelligence (OSINT), and cyber warfare defence for security professionals in India.",
-    "url": "https://www.innefu.com/events",
-    "source": "curated",
-    "tags": [
-      "Summit",
-      "AI Security",
-      "Bengaluru",
-      "OSINT"
-    ]
   }
 ]
