@@ -1,24 +1,24 @@
 {
-  "fetchedAt": "2026-12-18T09:55:22.349Z",
+  "fetchedAt": "2026-12-19T09:30:16.177Z",
   "counts": {
     "totalJobs": 45,
     "totalEvents": 4,
     "totalScholarships": 6,
-    "newJobs": 10,
+    "newJobs": 3,
     "newEvents": 0,
     "newScholarships": 0,
-    "totalNew": 10
+    "totalNew": 3
   },
   "jobs": [
     {
-      "id": "adzuna-6008325440",
-      "title": "Cybersecurity Consultant",
-      "organization": "Bean HR Consulting",
+      "id": "adzuna-6009949238",
+      "title": "Cybersecurity BD",
+      "organization": "Yokogawa",
       "location": "India",
       "type": "Full-time",
-      "postedDate": "2026-12-17T18:53:27.000Z",
-      "description": "We're Hiring | Cybersecurity Consultant | Gurugram Role: Cybersecurity Consultant Experience: 7 Years Location: Gurugram, Haryana We are looking for experienced cybersecurity professionals with strong hands-on expertise in security operations, infrastructure security, vulnerability management and incident response.  Key Responsibilities Manage and strengthen security controls across enterprise IT ",
-      "url": "https://www.adzuna.in/details/6008325440?utm_medium=api&utm_source=6848710c",
+      "postedDate": "2026-12-18T22:14:59.000Z",
+      "description": "Create Value for the Future, Deliver Real World Impact Yokogawa is a leading global provider of industrial automation and test & measurement solutions. We are at the forefront of innovation, advancing the future of industry through AI-driven autonomous operations, industrial cybersecurity, robotics, and next-generation technologies that enable smarter, safer, and more sustainable industries. We do",
+      "url": "https://www.adzuna.in/details/6009949238?utm_medium=api&utm_source=6848710c",
       "source": "adzuna",
       "tags": [
         "Cybersecurity",
@@ -26,59 +26,14 @@
       ]
     },
     {
-      "id": "adzuna-6009127865",
-      "title": "Cybersecurity Expert",
-      "organization": "Contract Remote",
-      "location": "Delhi, India",
-      "type": "Full-time",
-      "postedDate": "2026-12-18T09:48:55.000Z",
-      "description": "What does day-to-day look like? Label cybersecurity content against defined guidelines, such as classifying vulnerabilities, assessing attack techniques, and rating the accuracy and safety of AI model responses on security topics. Run light investigations: read code or logs, check whether an exploit or technique works as described, and look up CVEs, MITRE ATT&CK techniques or documentation to conf",
-      "url": "https://www.adzuna.in/details/6009127865?utm_medium=api&utm_source=6848710c",
-      "source": "adzuna",
-      "tags": [
-        "Cybersecurity",
-        "cybersecurity"
-      ]
-    },
-    {
-      "id": "adzuna-6008588961",
-      "title": "L1 SOC Analyst",
-      "organization": "ACE Money Transfer",
-      "location": "India",
-      "type": "Full-time",
-      "postedDate": "2026-12-17T22:15:03.000Z",
-      "description": "JOB TITLE: L1 SOC Analyst ROLE OVERVIEW First-line SOC analyst responsible for real-time monitoring and alert triage across SIEM, EDR/XDR platforms, and MDM platforms. Operates within a 24/7 shift model, escalating validated threats to L2 and maintaining accurate incident records throughout. KEY RESPONSIBILITIES Monitor and triage alerts from SIEM, EDR/XDR platform, and MDM platform during assigne",
-      "url": "https://www.adzuna.in/details/6008588961?utm_medium=api&utm_source=6848710c",
-      "source": "adzuna",
-      "tags": [
-        "Cybersecurity",
-        "SOC analyst"
-      ]
-    },
-    {
-      "id": "adzuna-6008603460",
-      "title": "L2 SOC Analyst",
-      "organization": "ACE Money Transfer",
-      "location": "India",
-      "type": "Full-time",
-      "postedDate": "2026-12-17T22:25:50.000Z",
-      "description": "JOB TITLE: L2 SOC Analyst ROLE OVERVIEW L2 SOC Analyst responsible for in-depth investigation of incidents escalated by L1, with deep hands-on expertise across SIEM, EDR/XDR platforms, and MDM platforms. Leads active incident response, drives detection improvements, and mentors L1 analysts. KEY RESPONSIBILITIES Investigate L1-escalated incidents using SIEM advanced correlation, rule tuning, and fu",
-      "url": "https://www.adzuna.in/details/6008603460?utm_medium=api&utm_source=6848710c",
-      "source": "adzuna",
-      "tags": [
-        "Cybersecurity",
-        "SOC analyst"
-      ]
-    },
-    {
-      "id": "adzuna-6008599521",
+      "id": "adzuna-6009336012",
       "title": "Penetration Testing Engineer",
       "organization": "Palo Alto Networks",
-      "location": "Hyderabad, Telangana",
+      "location": "Kyasaram, Hyderabad",
       "type": "Full-time",
-      "postedDate": "2026-12-17T22:23:16.000Z",
-      "description": "Our Mission At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do the most meaningful work of your career alongside people who are just as passionate as you",
-      "url": "https://www.adzuna.in/details/6008599521?utm_medium=api&utm_source=6848710c",
+      "postedDate": "2026-12-18T12:49:35.000Z",
+      "description": "Our Mission At Palo Alto Networks®, we're united by a shared mission-to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you're ready to do the most meaningful work of your career alongside people who are just as passionate as you",
+      "url": "https://www.adzuna.in/details/6009336012?utm_medium=api&utm_source=6848710c",
       "source": "adzuna",
       "tags": [
         "Cybersecurity",
@@ -86,78 +41,18 @@
       ]
     },
     {
-      "id": "adzuna-6005337153",
-      "title": "Cybersecurity Engineer - Penetration Testing & Vulnerability Assessment",
-      "organization": "First Soft Solutions",
-      "location": "Nungambakkam, Chennai",
+      "id": "adzuna-6009974080",
+      "title": "Lead Penetration Tester",
+      "organization": "Thomson Reuters",
+      "location": "Bangalore, Karnataka",
       "type": "Full-time",
-      "postedDate": "2026-12-16T00:31:40.000Z",
-      "description": "Cybersecurity Engineer Penetration Testing & Vulnerability Assessment Job Description First Soft Solutions LLC is seeking an experienced Penetration Testing Engineer specializing in cybersecurity assessments, application security, network security, and vulnerability management. The candidate will support authorized security assessments, evaluate enterprise security controls, and collaborate with t",
-      "url": "https://www.adzuna.in/details/6005337153?utm_medium=api&utm_source=6848710c",
+      "postedDate": "2026-12-18T22:31:59.000Z",
+      "description": "Job Description Thomson Reuters is seeking an experienced Lead Penetration Tester to lead security testing across applications, infrastructure, and products. The role focuses on leveraging Frontier AI models and AI-driven security testing tools to identify vulnerabilities, improve testing efficiency, and strengthen overall security posture. Key Responsibilities Lead penetration testing across appl",
+      "url": "https://www.adzuna.in/details/6009974080?utm_medium=api&utm_source=6848710c",
       "source": "adzuna",
       "tags": [
         "Cybersecurity",
         "penetration testing"
-      ]
-    },
-    {
-      "id": "adzuna-6008253243",
-      "title": "TECHNICAL LEAD - Ethical Hacking",
-      "organization": "Happiest Minds Technologies",
-      "location": "Bangalore, Karnataka",
-      "type": "Full-time",
-      "postedDate": "2026-12-17T18:24:34.000Z",
-      "description": "Senior Red Team Security Engineer Offensive Security | Adversary Emulation | Purple Teaming Job Title Red Team Security Engineer Department Information Security / Offensive Security Reports To Security Operations Manager (or equivalent) Location Remote Employment Type Full-time About the Role Ascend Learning is seeking a Red Team Security Engineer to emulate real-world adversaries and test our peo",
-      "url": "https://www.adzuna.in/details/6008253243?utm_medium=api&utm_source=6848710c",
-      "source": "adzuna",
-      "tags": [
-        "Cybersecurity",
-        "ethical hacking"
-      ]
-    },
-    {
-      "id": "adzuna-6009138044",
-      "title": "Application Security",
-      "organization": "Infosys Limited",
-      "location": "Bangalore, Karnataka",
-      "type": "Full-time",
-      "postedDate": "2026-12-18T09:53:25.000Z",
-      "description": "Key Responsibilities: Passionate about technology emerging technology and industry trends App Infrastructure networking image security Cloud security Implement Platform Engineering AI for security security for AI WAF SSL Ethical hacking Mentor junior team members Take bottom line accountability of Platforms and infrastructure availability and security Preferred Skills: Technology->Application Secu",
-      "url": "https://www.adzuna.in/details/6009138044?utm_medium=api&utm_source=6848710c",
-      "source": "adzuna",
-      "tags": [
-        "Cybersecurity",
-        "ethical hacking"
-      ]
-    },
-    {
-      "id": "adzuna-6009297654",
-      "title": "Network Security Engineer India",
-      "organization": "Darwin Recruitment",
-      "location": "Noida, Ghaziabad",
-      "type": "Full-time",
-      "postedDate": "2026-12-18T12:34:27.000Z",
-      "description": "Infrastructure Security and Network Engineer (DRWN) Job title - Infrastructure Security and Network Engineer Client Location - Noida, India Remote work offering - 0% (fully onsite in the Noida office, including on-call duty) Client Industry - Cybersecurity / Digital Platform Security Contract Length - Long term Contract type - Freelance Project focus Two positions are open within the global IT tea",
-      "url": "https://www.adzuna.in/details/6009297654?utm_medium=api&utm_source=6848710c",
-      "source": "adzuna",
-      "tags": [
-        "Cybersecurity",
-        "ethical hacking"
-      ]
-    },
-    {
-      "id": "adzuna-6008695986",
-      "title": "information security engineer",
-      "organization": "Trigent Software Private Limited",
-      "location": "Agara, Bangalore",
-      "type": "Full-time",
-      "postedDate": "2026-12-18T00:32:15.000Z",
-      "description": "Review security in the current state: identity, network, secrets and governance (D1.0). Define the quality-gate thresholds and the response to findings for SAST and secret scanning (D1.2). Define the secrets-management policy, least-privilege access and managed-identity use (D1.3). Define the security requirements for the API gateway: authentication, authorisation, mTLS and data protection (D3.2).",
-      "url": "https://www.adzuna.in/details/6008695986?utm_medium=api&utm_source=6848710c",
-      "source": "adzuna",
-      "tags": [
-        "Cybersecurity",
-        "information security"
       ]
     }
   ],
