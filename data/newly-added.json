@@ -1,15 +1,31 @@
 {
-  "fetchedAt": "2026-12-20T09:37:57.600Z",
+  "fetchedAt": "2026-12-21T10:59:00.632Z",
   "counts": {
     "totalJobs": 42,
     "totalEvents": 4,
     "totalScholarships": 6,
-    "newJobs": 0,
+    "newJobs": 1,
     "newEvents": 0,
     "newScholarships": 0,
-    "totalNew": 0
+    "totalNew": 1
   },
-  "jobs": [],
+  "jobs": [
+    {
+      "id": "adzuna-6012047384",
+      "title": "Cybersecurity Specialist",
+      "organization": "HSBC",
+      "location": "Mumbai, Maharashtra",
+      "type": "Full-time",
+      "postedDate": "2026-12-20T12:51:59.000Z",
+      "description": "Cybersecurity Specialist Location: Mumbai, MH, IN, 400063 Brand: HSBC Area of Interest: Technology Closing Date: Hybrid Worker Date: 18 Dec 2026 Job description Some careers open more doors than others. If you're looking for a career that will unlock new opportunities, join HSBC and experience the possibilities. Whether you want a career that could take you to the top, or simply take you in an exc",
+      "url": "https://www.adzuna.in/details/6012047384?utm_medium=api&utm_source=6848710c",
+      "source": "adzuna",
+      "tags": [
+        "Cybersecurity",
+        "cybersecurity"
+      ]
+    }
+  ],
   "events": [],
   "scholarships": []
 }
