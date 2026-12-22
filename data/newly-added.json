@@ -1,28 +1,73 @@
 {
-  "fetchedAt": "2026-12-21T10:59:00.632Z",
+  "fetchedAt": "2026-12-22T10:36:39.647Z",
   "counts": {
-    "totalJobs": 42,
+    "totalJobs": 45,
     "totalEvents": 4,
     "totalScholarships": 6,
-    "newJobs": 1,
+    "newJobs": 4,
     "newEvents": 0,
     "newScholarships": 0,
-    "totalNew": 1
+    "totalNew": 4
   },
   "jobs": [
     {
-      "id": "adzuna-6012047384",
-      "title": "Cybersecurity Specialist",
-      "organization": "HSBC",
-      "location": "Mumbai, Maharashtra",
+      "id": "adzuna-6015791421",
+      "title": "Director, Cybersecurity",
+      "organization": "Nationwide",
+      "location": "Hyderabad, Telangana",
       "type": "Full-time",
-      "postedDate": "2026-12-20T12:51:59.000Z",
-      "description": "Cybersecurity Specialist Location: Mumbai, MH, IN, 400063 Brand: HSBC Area of Interest: Technology Closing Date: Hybrid Worker Date: 18 Dec 2026 Job description Some careers open more doors than others. If you're looking for a career that will unlock new opportunities, join HSBC and experience the possibilities. Whether you want a career that could take you to the top, or simply take you in an exc",
-      "url": "https://www.adzuna.in/details/6012047384?utm_medium=api&utm_source=6848710c",
+      "postedDate": "2026-12-21T17:57:55.000Z",
+      "description": "If you’re passionate about being part of a dynamic organization that enables a Fortune 100 company with nearly $70 billion in annual sales to drive innovation and adopt new technologies that deliver business results, then Nationwide’s Technology team could be the place for you! At Nationwide®, “on your side” goes beyond just words. Our customers are at the center of everything we do and we’re look",
+      "url": "https://www.adzuna.in/details/6015791421?utm_medium=api&utm_source=6848710c",
       "source": "adzuna",
       "tags": [
         "Cybersecurity",
         "cybersecurity"
+      ]
+    },
+    {
+      "id": "adzuna-6016553001",
+      "title": "Penetration Testing Consultant",
+      "organization": "viraaj hr solutions",
+      "location": "Hyderabad, Telangana",
+      "type": "Full-time",
+      "postedDate": "2026-12-22T10:03:24.000Z",
+      "description": "About the Opportunity We operate in the Cybersecurity and Information Security sector, helping enterprises identify, validate, and remediate vulnerabilities across applications, networks, and cloud infrastructure. Our consultants deliver hands-on offensive security assessments that strengthen client defenses against real-world threats. This is an on-site role based in India, ideal for security pro",
+      "url": "https://www.adzuna.in/details/6016553001?utm_medium=api&utm_source=6848710c",
+      "source": "adzuna",
+      "tags": [
+        "Cybersecurity",
+        "penetration testing"
+      ]
+    },
+    {
+      "id": "adzuna-6016553085",
+      "title": "Cyber Security Trainer- Edtech - Freelance",
+      "organization": "CADWORKS INDIA Pvt Ltd",
+      "location": "India",
+      "type": "Part-time",
+      "postedDate": "2026-12-22T10:03:25.000Z",
+      "description": "Job Title: Cyber Security Trainer (Freelance) Company: CADWORKS Location: Remote (work from anywhere in India) Engagement: Freelance / Contract, flexible hours About CADWORKS CADWORKS is an Indian edtech brand that offers practical, job-focused upskilling programs for students and working professionals. Role Overview We are looking for a freelance Cyber Security Trainer to run live online sessions",
+      "url": "https://www.adzuna.in/details/6016553085?utm_medium=api&utm_source=6848710c",
+      "source": "adzuna",
+      "tags": [
+        "Cybersecurity",
+        "ethical hacking"
+      ]
+    },
+    {
+      "id": "adzuna-6016553066",
+      "title": "Cyber Security Trainer - Freelance",
+      "organization": "CADWORKS INDIA Pvt Ltd",
+      "location": "India",
+      "type": "Part-time",
+      "postedDate": "2026-12-22T10:03:24.000Z",
+      "description": "Job Title: Cyber Security Trainer (Freelance) Company: CADWORKS Location: Remote (work from anywhere in India) Engagement: Freelance / Contract, flexible hours About CADWORKS CADWORKS is an Indian edtech brand that offers practical, job-focused upskilling programs for students and working professionals. Role Overview We are looking for a freelance Cyber Security Trainer to run live online sessions",
+      "url": "https://www.adzuna.in/details/6016553066?utm_medium=api&utm_source=6848710c",
+      "source": "adzuna",
+      "tags": [
+        "Cybersecurity",
+        "ethical hacking"
       ]
     }
   ],
