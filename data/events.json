@@ -44,21 +44,5 @@
       "OWASP",
       "Cloud Security"
     ]
-  },
-  {
-    "id": "event-curated-aHR0cHM6Ly9i",
-    "title": "BSides Delhi 2026",
-    "organization": "Security BSides Community",
-    "location": "New Delhi, India",
-    "date": "2026-10-24",
-    "description": "Community-driven information security conference for hackers, researchers, and students to present security research, workshops, and capture-the-flag competitions.",
-    "url": "https://bsidesdelhi.in/",
-    "source": "curated",
-    "tags": [
-      "Conference",
-      "Delhi",
-      "Community",
-      "CTF"
-    ]
   }
 ]
