@@ -1,46 +1,15 @@
 {
-  "fetchedAt": "2026-12-26T10:26:48.975Z",
+  "fetchedAt": "2026-12-27T10:36:02.715Z",
   "counts": {
-    "totalJobs": 44,
+    "totalJobs": 36,
     "totalEvents": 3,
     "totalScholarships": 6,
-    "newJobs": 2,
+    "newJobs": 0,
     "newEvents": 0,
     "newScholarships": 0,
-    "totalNew": 2
+    "totalNew": 0
   },
-  "jobs": [
-    {
-      "id": "adzuna-6012617532",
-      "title": "Leader, Cybersecurity",
-      "organization": "Genpact",
-      "location": "India",
-      "type": "Full-time",
-      "postedDate": "2026-12-20T22:23:23.000Z",
-      "description": "Leader, Cybersecurity Ready to turn bold ideas into real-world impact? At Genpact, we don’t just adapt to change, we lead it. AI and digital innovation are transforming the way businesses work, and we’re at the forefront of it. Genpact’s AI Gigafactory , our industry-first accelerator, exemplifies how we scale advanced technology solutions to help global enterprises work smarter, grow faster, and ",
-      "url": "https://www.adzuna.in/details/6012617532?utm_medium=api&utm_source=6848710c",
-      "source": "adzuna",
-      "tags": [
-        "Cybersecurity",
-        "cybersecurity"
-      ]
-    },
-    {
-      "id": "adzuna-6021450398",
-      "title": "IT Delivery",
-      "organization": "Infosys Limited",
-      "location": "Bangalore, Karnataka",
-      "type": "Full-time",
-      "postedDate": "2026-12-26T10:00:22.000Z",
-      "description": "Key Responsibilities: A day in the life of an Infoscion As part of the Infosys consulting team your primary role would be to actively aid the consulting team in different phases of the project including problem definition effort estimation diagnosis solution generation and design and deployment You will explore the alternatives to the recommended solutions based on research that includes literatur",
-      "url": "https://www.adzuna.in/details/6021450398?utm_medium=api&utm_source=6848710c",
-      "source": "adzuna",
-      "tags": [
-        "Cybersecurity",
-        "ethical hacking"
-      ]
-    }
-  ],
+  "jobs": [],
   "events": [],
   "scholarships": []
 }
