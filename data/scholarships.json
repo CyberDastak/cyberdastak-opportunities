@@ -76,20 +76,5 @@
       "Postgraduate",
       "Tuition Assistance"
     ]
-  },
-  {
-    "id": "scholarship-curated-aHR0cHM6Ly93",
-    "title": "SANS Cyber Diversity Academy Scholarship",
-    "organization": "SANS Institute",
-    "location": "Online (India Eligible)",
-    "deadline": "2026-10-30",
-    "description": "100% full tuition scholarship covering GIAC certifications (GSEC, GCIH), hands-on lab training, and direct recruitment pathways into global security roles.",
-    "url": "https://www.sans.org/scholarship-academies/",
-    "source": "curated",
-    "tags": [
-      "GIAC Vouchers",
-      "Hands-on Labs",
-      "Diversity"
-    ]
   }
 ]
