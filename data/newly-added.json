@@ -1,31 +1,15 @@
 {
-  "fetchedAt": "2026-12-30T11:01:41.126Z",
+  "fetchedAt": "2026-12-31T11:23:24.612Z",
   "counts": {
-    "totalJobs": 36,
+    "totalJobs": 32,
     "totalEvents": 3,
-    "totalScholarships": 5,
-    "newJobs": 1,
+    "totalScholarships": 4,
+    "newJobs": 0,
     "newEvents": 0,
     "newScholarships": 0,
-    "totalNew": 1
+    "totalNew": 0
   },
-  "jobs": [
-    {
-      "id": "adzuna-6024793653",
-      "title": "Cybersecurity Sales",
-      "organization": "Innefu Labs Limited",
-      "location": "Maurya Enclave, North West Delhi",
-      "type": "Full-time",
-      "postedDate": "2026-12-30T03:11:00.000Z",
-      "description": "Role Summary We are looking for an experienced B2G sales professional to drive the sales of digital forensics products, forensic lab solutions, and analytics solutions exclusively to Indian government and law enforcement agencies. Based in Delhi NCR, you will own the complete sales cycle—from lead generation and GeM tender management to deal closure and payment collection. Key Responsibilities · G",
-      "url": "https://www.adzuna.in/details/6024793653?utm_medium=api&utm_source=6848710c",
-      "source": "adzuna",
-      "tags": [
-        "Cybersecurity",
-        "cybersecurity"
-      ]
-    }
-  ],
+  "jobs": [],
   "events": [],
   "scholarships": []
 }
